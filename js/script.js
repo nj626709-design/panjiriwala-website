@@ -3,17 +3,6 @@ const WHATSAPP_NUMBER = "917719599710"; // Panjiriwala Mumbai WhatsApp (India co
 const products = [
   {
     id: 1,
-    name: "Traditional Panjiri",
-    category: "panjiri",
-    desc: "A wholesome taste of tradition, prepared for sharing.",
-    price: 499,
-    badge: "HOUSE FAVOURITE",
-    image: "assets/protein powder.jpg",
-    long: "A comforting traditional treat inspired by familiar homemade flavours. Confirm ingredients, pack size and price with Panjiriwala before publishing."
-  },
-
-  {
-    id: 2,
     name: "Desi Ghee Laddoo",
     category: "laddoo",
     desc: "Rich, comforting and made for sharing.",
@@ -24,7 +13,7 @@ const products = [
   },
 
   {
-    id: 3,
+    id: 2,
     name: "Panjiri Gift Box",
     category: "gifting",
     desc: "A thoughtful gift for your loved ones.",
@@ -35,7 +24,7 @@ const products = [
   },
 
   {
-    id: 4,
+    id: 3,
     name: "Festive Laddoo Box",
     category: "gifting",
     desc: "Celebrate life's sweetest occasions.",
