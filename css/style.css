@@ -68,3 +68,12 @@
 .bulk-event-list li:before{content:'✦';position:absolute;left:0;color:var(--gold)}
 .bulk-orders-copy>small{display:block;margin-top:13px;color:#7b8279;font-size:10px}
 @media(max-width:720px){.bulk-orders-section{grid-template-columns:1fr;gap:28px}.bulk-orders-photo{min-height:300px}.bulk-orders-copy h2{font-size:42px}.bulk-event-list{grid-template-columns:1fr 1fr;gap:11px 10px}.bulk-event-list li{font-size:10px}}
+
+
+/* Replace unrelated stock cake visual with Panjiriwala product-photo collage */
+.gift-visual{position:relative;min-height:450px;background:none!important;display:grid;grid-template-columns:1.25fr .75fr;grid-template-rows:1fr 1fr;gap:12px}
+.gift-photo{background-position:center;background-size:cover;background-repeat:no-repeat;min-width:0;min-height:0}
+.gift-photo-main{grid-row:1 / 3;background-image:url('../assets/gifting-special.jpg')}
+.gift-photo-top{background-image:url('../assets/laddu-box.jpg')}
+.gift-photo-bottom{background-image:url('../assets/laddu.jpg')}
+@media(max-width:720px){.gift-visual{min-height:340px;gap:8px}}
