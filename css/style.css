@@ -55,3 +55,16 @@
 @keyframes cardIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
 @keyframes cartBump{0%,100%{transform:scale(1)}40%{transform:scale(1.08)}70%{transform:scale(.97)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+
+/* Bulk and celebration orders */
+.bulk-orders-section{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center;background:#f8f3e9}
+.bulk-orders-photo{min-height:440px;background:url('../assets/gifting-special.jpg') center/cover no-repeat}
+.bulk-orders-copy h2{font-size:clamp(38px,4.5vw,56px);line-height:1.12;margin:0 0 18px;color:var(--green)}
+.bulk-orders-copy h2 em{color:var(--gold);font-weight:500}
+.bulk-orders-copy>p:not(.eyebrow){max-width:470px;color:#6e796f;font-size:13px;line-height:1.9}
+.bulk-event-list{list-style:none;padding:0;margin:22px 0 25px;display:grid;grid-template-columns:1fr 1fr;gap:12px 18px}
+.bulk-event-list li{font-size:11px;color:var(--green);padding-left:18px;position:relative;line-height:1.5}
+.bulk-event-list li:before{content:'✦';position:absolute;left:0;color:var(--gold)}
+.bulk-orders-copy>small{display:block;margin-top:13px;color:#7b8279;font-size:10px}
+@media(max-width:720px){.bulk-orders-section{grid-template-columns:1fr;gap:28px}.bulk-orders-photo{min-height:300px}.bulk-orders-copy h2{font-size:42px}.bulk-event-list{grid-template-columns:1fr 1fr;gap:11px 10px}.bulk-event-list li{font-size:10px}}
